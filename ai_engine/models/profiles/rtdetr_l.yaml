@@ -1,0 +1,5 @@
+architecture: rtdetr-l
+framework: ultralytics
+imgsz: 640
+conf: 0.35
+notes: Candidate transformer detector for dense intersections.
