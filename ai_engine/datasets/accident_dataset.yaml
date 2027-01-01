@@ -1,0 +1,18 @@
+# Dataset descriptor for custom vehicle & collision fine-tuning
+path: ./ai_engine/datasets/data
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: bicycle
+  1: car
+  2: motorcycle
+  3: bus
+  4: truck
+  5: collision_region
+
+notes: >
+  Use only authorized, anonymized road traffic datasets (e.g., CCD, CADP, BDD100K,
+  or municipal traffic clips with proper licensing). Blur faces and license plates
+  prior to storage or redistribution.
