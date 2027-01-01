@@ -3,3 +3,10 @@
 - Fixed CCTV cameras always use configured coordinates (`coordinate_source=fixed_config`).
 - Mobile cameras support authorized GPS metadata (`coordinate_source=mobile_gps`).
 - GPS positions are never guessed or fabricated from raw video pixels.
+
+## Marker Legend
+- Blue: Online/Monitoring Camera
+- Amber: Suspected Incident (Pending Verification)
+- Red: Verified / In-Progress Incident
+- Green: Resolved Incident
+
