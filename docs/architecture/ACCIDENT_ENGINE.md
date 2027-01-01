@@ -11,3 +11,10 @@
 ## Evidence Integrity
 Each captured PNG snapshot stores its byte size, frame index, retention expiry, and SHA-256 hash inside `incident_evidence`.
 
+## Classification Taxonomy
+- `normal_traffic`
+- `suspicious_movement`
+- `suspected_accident`
+- `verified_accident` (human only)
+- `false_positive` (human only)
+
