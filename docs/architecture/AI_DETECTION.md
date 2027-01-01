@@ -11,3 +11,8 @@
 1. Ultralytics YOLO (`yolo`)
 2. OpenCV MOG2 background subtraction (`opencv_motion`)
 3. NumPy frame-difference fallback (`numpy_motion`)
+
+## Confidence Separation
+- **Detection confidence:** probability that an object detector bounding box is a vehicle.
+- **Event confidence:** temporal fusion score across consecutive frames indicating collision likelihood.
+
