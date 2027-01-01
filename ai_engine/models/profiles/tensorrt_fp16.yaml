@@ -1,0 +1,5 @@
+engine: tensorrt
+precision: fp16
+workspace_gb: 4
+dynamic_batch: true
+max_batch: 8
