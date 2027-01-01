@@ -1,0 +1,8 @@
+{
+  "bicycle": 2.1,
+  "car": 1.0,
+  "motorcycle": 1.8,
+  "bus": 1.6,
+  "truck": 1.4,
+  "collision_region": 3.5
+}
