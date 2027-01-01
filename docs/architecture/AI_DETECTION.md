@@ -16,3 +16,6 @@
 - **Detection confidence:** probability that an object detector bounding box is a vehicle.
 - **Event confidence:** temporal fusion score across consecutive frames indicating collision likelihood.
 
+## Limitations
+A basic object detector alone cannot reliably identify road collisions. Always pair detection with multi-frame trajectory analysis and evaluate on labeled real-world datasets before deployment.
+
