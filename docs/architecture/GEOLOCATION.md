@@ -13,3 +13,6 @@
 ## Tile Attribution
 OpenStreetMap tile usage preserves mandatory `© OpenStreetMap contributors` attribution.
 
+## Demo Seed Data
+All seeded incidents set `is_synthetic_test=True` and carry `[DEMO]` prefixes so they are unmistakable from real camera events.
+
