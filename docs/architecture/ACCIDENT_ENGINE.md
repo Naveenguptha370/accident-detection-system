@@ -7,3 +7,7 @@
 5. Evaluate evidence over rolling multi-frame window
 6. Compute weighted accident event confidence
 7. Generate suspected accident event (human verification mandatory)
+
+## Evidence Integrity
+Each captured PNG snapshot stores its byte size, frame index, retention expiry, and SHA-256 hash inside `incident_evidence`.
+
