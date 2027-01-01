@@ -10,3 +10,6 @@
 - Red: Verified / In-Progress Incident
 - Green: Resolved Incident
 
+## Tile Attribution
+OpenStreetMap tile usage preserves mandatory `© OpenStreetMap contributors` attribution.
+
