@@ -1,0 +1,6 @@
+model: yolov8s.pt
+imgsz: 640
+conf: 0.30
+iou: 0.45
+half: true
+target_fps: 20
