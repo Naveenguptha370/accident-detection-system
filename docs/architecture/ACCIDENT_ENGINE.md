@@ -1,0 +1,9 @@
+# 7-Stage Temporal Accident Detection Engine
+
+1. Detect vehicles
+2. Track detected vehicles across frames
+3. Analyze motion and pairwise interactions
+4. Identify potential collision indicators
+5. Evaluate evidence over rolling multi-frame window
+6. Compute weighted accident event confidence
+7. Generate suspected accident event (human verification mandatory)
