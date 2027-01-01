@@ -18,3 +18,6 @@ Each captured PNG snapshot stores its byte size, frame index, retention expiry, 
 - `verified_accident` (human only)
 - `false_positive` (human only)
 
+## Synthetic Benchmark
+Run `python ai_engine/evaluation/benchmark_temporal.py` to verify regression behavior on baseline scenarios. Synthetic results do not replace real labeled CCTV validation.
+
