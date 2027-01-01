@@ -27,3 +27,6 @@ Run `python ai_engine/evaluation/benchmark_temporal.py` to verify regression beh
 - `medium`: confidence >= 0.55
 - `low`: below 0.55
 
+## Safety Invariant
+Automated output never dispatches real emergency services without explicit human confirmation.
+
