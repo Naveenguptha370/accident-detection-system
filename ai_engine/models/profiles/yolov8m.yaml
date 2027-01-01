@@ -1,0 +1,5 @@
+model: yolov8m.pt
+imgsz: 832
+conf: 0.28
+iou: 0.45
+target_fps: 15
